@@ -1,178 +1,7 @@
 [
   {
-    "id": "auto-e57054d93aab",
-    "title": "“机聚英才 自创未来” 2026届毕业生春季招聘会",
-    "targetAudience": "university",
-    "region": [
-      "广东"
-    ],
-    "universities": [
-      "广州大学",
-      "广东工业大学"
-    ],
-    "graduateYears": [
-      "2026届"
-    ],
-    "activityType": "线下双选会",
-    "format": "offline",
-    "platform": null,
-    "location": "广东工业大学大学城校区工学二号馆西门连廊 详情 ☎ 电话 大学城校区：020-39325251（用人单位校园宣讲）、020-39322618（用人单位校园招聘） 大学城校区：020-39322471（",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-04-10",
-    "activityEndDate": "2026-04-23",
-    "registrationDeadline": "2026-04-23",
-    "enterpriseRegUrl": "https://career.gdut.edu.cn/jobfair/view/id/51375",
-    "enterpriseRegMethod": "线上报名",
-    "sourceLinks": [
-      {
-        "title": "广东工业大学就业网-详情",
-        "url": "https://career.gdut.edu.cn/jobfair/view/id/51375"
-      }
-    ],
-    "isVerified": true,
-    "createdAt": "2026-11-30"
-  },
-  {
-    "id": "auto-67ead36e1000",
-    "title": "2026届毕业生春季（综合类）校园双选会",
-    "targetAudience": "university",
-    "region": [
-      "广东"
-    ],
-    "universities": [
-      "广州大学",
-      "广东工业大学"
-    ],
-    "graduateYears": [
-      "2026届"
-    ],
-    "activityType": "宣讲会",
-    "format": "offline",
-    "platform": null,
-    "location": "大学城校区图书馆架空层 详情 ☎ 电话 大学城校区：020-39325251（用人单位校园宣讲）、020-39322618（用人单位校园招聘） 大学城校区：020-39322471（学生就业事务咨询）",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-04-22",
-    "activityEndDate": "2026-05-19",
-    "registrationDeadline": "2026-05-19",
-    "enterpriseRegUrl": "https://career.gdut.edu.cn/jobfair/view/id/51378",
-    "enterpriseRegMethod": "线上报名",
-    "sourceLinks": [
-      {
-        "title": "广东工业大学就业网-详情",
-        "url": "https://career.gdut.edu.cn/jobfair/view/id/51378"
-      }
-    ],
-    "isVerified": true,
-    "createdAt": "2026-11-30"
-  },
-  {
-    "id": "auto-38632ced4dd5",
-    "title": "“春启新程，才聚羊城”广东工业大学2026届毕业生春季(综合类)校园双选会",
-    "targetAudience": "university",
-    "region": [
-      "广东"
-    ],
-    "universities": [
-      "广州大学",
-      "广东工业大学"
-    ],
-    "graduateYears": [
-      "2026届"
-    ],
-    "activityType": "线下双选会",
-    "format": "offline",
-    "platform": null,
-    "location": "大学城校区图书馆架空层 详情 ☎ 电话 大学城校区：020-39325251（用人单位校园宣讲）、020-39322618（用人单位校园招聘） 大学城校区：020-39322471（学生就业事务咨询）",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-03-10",
-    "activityEndDate": "2026-03-28",
-    "registrationDeadline": "2026-03-28",
-    "enterpriseRegUrl": "https://career.gdut.edu.cn/jobfair/view/id/51369",
-    "enterpriseRegMethod": "线上报名",
-    "sourceLinks": [
-      {
-        "title": "广东工业大学就业网-详情",
-        "url": "https://career.gdut.edu.cn/jobfair/view/id/51369"
-      }
-    ],
-    "isVerified": true,
-    "createdAt": "2026-11-30"
-  },
-  {
-    "id": "auto-3e86f14f67ca",
-    "title": "“青衿致远·职映星河” 广东工业大学2026届毕业生春季（综合类）校园招聘会",
-    "targetAudience": "university",
-    "region": [
-      "广东"
-    ],
-    "universities": [
-      "广州大学",
-      "广东工业大学"
-    ],
-    "graduateYears": [
-      "2026届"
-    ],
-    "activityType": "线下双选会",
-    "format": "offline",
-    "platform": null,
-    "location": "大学城校区图书馆架空层 详情 ☎ 电话 大学城校区：020-39325251（用人单位校园宣讲）、020-39322618（用人单位校园招聘） 大学城校区：020-39322471（学生就业事务咨询）",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-03-14",
-    "activityEndDate": "2026-04-10",
-    "registrationDeadline": "2026-04-10",
-    "enterpriseRegUrl": "https://career.gdut.edu.cn/jobfair/view/id/51366",
-    "enterpriseRegMethod": "线上报名",
-    "sourceLinks": [
-      {
-        "title": "广东工业大学就业网-详情",
-        "url": "https://career.gdut.edu.cn/jobfair/view/id/51366"
-      }
-    ],
-    "isVerified": true,
-    "createdAt": "2026-11-30"
-  },
-  {
-    "id": "auto-75c7592250d8",
-    "title": "“就”在南粤，“职”通未来 广东省高校联合2026届毕业生暨2027届实习生空中双选会邀请函",
-    "targetAudience": "university",
-    "region": [
-      "广东"
-    ],
-    "universities": [
-      "广州大学",
-      "广东工业大学"
-    ],
-    "graduateYears": [
-      "2026届",
-      "2027届"
-    ],
-    "activityType": "空中双选会",
-    "format": "hybrid",
-    "platform": "",
-    "location": "网络招聘会，在线投递简历 详情 ☎ 电话 大学城校区：020-39325251（用人单位校园宣讲）、020-39322618（用人单位校园招聘） 大学城校区：020-39322471（学生就业事务咨询",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-06-02",
-    "activityEndDate": "2026-07-31",
-    "registrationDeadline": "2026-07-31",
-    "enterpriseRegUrl": "https://career.gdut.edu.cn/jobfair/view/id/51379",
-    "enterpriseRegMethod": "线上报名",
-    "sourceLinks": [
-      {
-        "title": "广东工业大学就业网-详情",
-        "url": "https://career.gdut.edu.cn/jobfair/view/id/51379"
-      }
-    ],
-    "isVerified": true,
-    "createdAt": "2026-11-30"
-  },
-  {
-    "id": "auto-307c0563d39b",
-    "title": "2026届毕业生就业暨2027届暑期实习线上招聘会",
+    "id": "auto-6519c2243e04",
+    "title": "中山大学统一身份认证",
     "targetAudience": "university",
     "region": [
       "广东"
@@ -181,18 +10,17 @@
       "中山大学"
     ],
     "graduateYears": [
-      "2026届",
-      "2027届"
+      "2026届"
     ],
-    "activityType": "网络招聘会",
-    "format": "hybrid",
-    "platform": "",
-    "location": "网络招聘会，在线投递简历 主办单位：中山大学党委学生工作部 2026届毕业生就业暨2027届暑期实习线上招聘会 22个 参会企业 572个 招聘人数 56个 可投职位 17599个 关注人次 浏览次数",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-06-22",
-    "activityEndDate": "2026-09-10",
-    "registrationDeadline": "2026-09-10",
+    "activityType": "线下双选会",
+    "format": "offline",
+    "platform": null,
+    "location": "",
+    "status": "preview",
+    "registrationStatus": "open",
+    "activityStartDate": "",
+    "activityEndDate": "",
+    "registrationDeadline": "",
     "enterpriseRegUrl": "https://career.sysu.edu.cn/largefairs/view/id/6613/domain/sysu",
     "enterpriseRegMethod": "线上报名",
     "sourceLinks": [
@@ -202,11 +30,11 @@
       }
     ],
     "isVerified": true,
-    "createdAt": "2026-11-30"
+    "createdAt": "2026-12-01"
   },
   {
-    "id": "auto-40aebd0acc48",
-    "title": "【邀请函】“就”在南粤，“职”通未来  广东省高校联合2026届毕业生暨2027届实习生空中双选会",
+    "id": "auto-e26177648403",
+    "title": "统一身份认证平台",
     "targetAudience": "university",
     "region": [
       "广东"
@@ -215,18 +43,17 @@
       "暨南大学"
     ],
     "graduateYears": [
-      "2026届",
-      "2027届"
+      "2026届"
     ],
-    "activityType": "空中双选会",
-    "format": "hybrid",
-    "platform": "",
-    "location": "网络招聘会，在线投递简历 详情 暨大就业 暨南大学学生就业指导中心 暨南大学学生就业指导中心",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-06-05",
-    "activityEndDate": "2026-07-31",
-    "registrationDeadline": "2026-07-31",
+    "activityType": "线下双选会",
+    "format": "offline",
+    "platform": null,
+    "location": "",
+    "status": "preview",
+    "registrationStatus": "open",
+    "activityStartDate": "",
+    "activityEndDate": "",
+    "registrationDeadline": "",
     "enterpriseRegUrl": "https://scdc.jnu.edu.cn/jobfair/view/id/51827",
     "enterpriseRegMethod": "线上报名",
     "sourceLinks": [
@@ -236,72 +63,6 @@
       }
     ],
     "isVerified": true,
-    "createdAt": "2026-11-30"
-  },
-  {
-    "id": "auto-900d82eb2ccc",
-    "title": "“逐梦湾区・职通山海”暨南大学2026届毕业生春季（综合类）校园双选会——番禺校区专场",
-    "targetAudience": "university",
-    "region": [
-      "广东"
-    ],
-    "universities": [
-      "暨南大学"
-    ],
-    "graduateYears": [
-      "2026届"
-    ],
-    "activityType": "宣讲会",
-    "format": "offline",
-    "platform": null,
-    "location": "暨南大学番禺校区T1、T2宿舍楼架空层 详情 暨大就业 暨南大学学生就业指导中心 暨南大学学生就业指导中心",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-03-11",
-    "activityEndDate": "2026-03-13",
-    "registrationDeadline": "2026-03-13",
-    "enterpriseRegUrl": "https://scdc.jnu.edu.cn/jobfair/view/id/51812",
-    "enterpriseRegMethod": "线上报名",
-    "sourceLinks": [
-      {
-        "title": "暨南大学就业网-详情",
-        "url": "https://scdc.jnu.edu.cn/jobfair/view/id/51812"
-      }
-    ],
-    "isVerified": true,
-    "createdAt": "2026-11-30"
-  },
-  {
-    "id": "auto-ee17b4b20acd",
-    "title": "逐梦湾区·职通山海——暨南大学2026年春季校园双选会（番禺校区）理工、药学、化材、经管、语言类专场第二场",
-    "targetAudience": "university",
-    "region": [
-      "广东"
-    ],
-    "universities": [
-      "暨南大学"
-    ],
-    "graduateYears": [
-      "2026届"
-    ],
-    "activityType": "宣讲会",
-    "format": "offline",
-    "platform": null,
-    "location": "暨南大学番禺校区T2架空层 详情 暨大就业 暨南大学学生就业指导中心 暨南大学学生就业指导中心",
-    "status": "ended",
-    "registrationStatus": "closed",
-    "activityStartDate": "2026-04-21",
-    "activityEndDate": "2026-04-23",
-    "registrationDeadline": "2026-04-23",
-    "enterpriseRegUrl": "https://scdc.jnu.edu.cn/jobfair/view/id/51820",
-    "enterpriseRegMethod": "线上报名",
-    "sourceLinks": [
-      {
-        "title": "暨南大学就业网-详情",
-        "url": "https://scdc.jnu.edu.cn/jobfair/view/id/51820"
-      }
-    ],
-    "isVerified": true,
-    "createdAt": "2026-11-30"
+    "createdAt": "2026-12-01"
   }
 ]
