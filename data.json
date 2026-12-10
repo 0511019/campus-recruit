@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-1ca41be4b786",
+    "title": "403 Forbidden",
+    "targetAudience": "university",
+    "region": [
+      "广东"
+    ],
+    "universities": [
+      "广东工业大学"
+    ],
+    "graduateYears": [
+      "2026届"
+    ],
+    "activityType": "线下双选会",
+    "format": "offline",
+    "platform": null,
+    "location": "",
+    "status": "preview",
+    "registrationStatus": "open",
+    "activityStartDate": "",
+    "activityEndDate": "",
+    "registrationDeadline": "",
+    "enterpriseRegUrl": "https://career.gdut.edu.cn/jobfair/view/id/51375",
+    "enterpriseRegMethod": "线上报名",
+    "sourceLinks": [
+      {
+        "title": "广东工业大学就业网-详情",
+        "url": "https://career.gdut.edu.cn/jobfair/view/id/51375"
+      }
+    ],
+    "isVerified": true,
+    "createdAt": "2026-12-10"
+  },
+  {
     "id": "auto-6519c2243e04",
     "title": "中山大学统一身份认证",
     "targetAudience": "university",
@@ -30,7 +63,7 @@
       }
     ],
     "isVerified": true,
-    "createdAt": "2026-12-09"
+    "createdAt": "2026-12-10"
   },
   {
     "id": "auto-e26177648403",
@@ -63,6 +96,6 @@
       }
     ],
     "isVerified": true,
-    "createdAt": "2026-12-09"
+    "createdAt": "2026-12-10"
   }
 ]
